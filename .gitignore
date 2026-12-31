@@ -1,0 +1,6 @@
+# Created by the app when it runs
+energy_data.xlsx
+reports/
+
+# Python cache
+__pycache__/
